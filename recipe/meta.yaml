@@ -1,13 +1,13 @@
 {% set name = "keplergl" %}
-{% set version = "0.3.7" %}
+{% set version = "0.5.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 52357af658ff21cf478b18e8670f9ee39c295dfdfe72a8f00cfcc523a7979962
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: 8f31b82516c2c7b92039fe7ea250d9eeee437971cd31ff0e957e2af0f5033ba8
 
 build:
   noarch: python
